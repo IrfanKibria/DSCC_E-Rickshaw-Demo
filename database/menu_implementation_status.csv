@@ -1,0 +1,196 @@
+﻿Code,Master Menu,Submenu,Bangla,Original Baseline,Source Portal Eligibility,Current Status,Page Handler
+1.1,Dashboard,Administrative Dashboard,প্রশাসনিক ড্যাশবোর্ড,True,CC,Mapped source / runtime unverified,dashboard
+1.2,Dashboard,Activity Summary,কার্যক্রমের সারাংশ,True,"CC,FAC,DMP,CIT,FIT,GOV,INF",Mapped source / runtime unverified,dashboard
+1.3,Dashboard,Pending Activities,অপেক্ষমাণ কার্যক্রম,True,"CC,FAC,DMP,FIT,GOV,INF",Mapped source / runtime unverified,tasks
+1.4,Dashboard,Notifications,নোটিফিকেশন,True,"CC,FAC,DMP,CIT,FIT,GOV,INF",Reserved / not implemented,
+2.1,Application Management,All Applications,সকল আবেদন,True,"CC,FAC,CIT,INF",Mapped source / runtime unverified,applications
+2.2,Application Management,New Application,নতুন আবেদন,True,CC,Reserved / not implemented,
+2.3,Application Management,Application Review,আবেদন যাচাই,True,CC,Mapped source / runtime unverified,tasks
+2.4,Application Management,Application Correction,আবেদন সংশোধন,True,"CC,FAC,CIT,INF",Reserved / not implemented,
+2.5,Application Management,Appeal Application,আপিল আবেদন,True,"CC,CIT",Reserved / not implemented,
+2.6,Application Management,Application Tracking,আবেদন ট্র্যাকিং,True,"CC,FAC,CIT,INF",Mapped source / runtime unverified,applications
+3.1,Manufacturer Management,New Institution Application Entry,নতুন প্রতিষ্ঠান আবেদন এন্ট্রি,True,CC,Reserved / not implemented,
+3.2,Manufacturer Management,Manufacturer Application,উৎপাদনকারী প্রতিষ্ঠানের আবেদন,True,"CC,GOV",Mapped source / runtime unverified,manufacturer
+3.3,Manufacturer Management,Organization Profile,প্রতিষ্ঠানের প্রোফাইল,True,"CC,FAC",Reserved / not implemented,
+3.4,Manufacturer Management,Factory Information,কারখানার তথ্য,True,"CC,FAC",Reserved / not implemented,
+3.5,Manufacturer Management,Organization Documents,প্রতিষ্ঠানের নথিপত্র,True,"CC,FAC,GOV",Reserved / not implemented,
+3.6,Manufacturer Management,Institution Verification,প্রতিষ্ঠান যাচাই,True,CC,Mapped source / runtime unverified,manufacturer_verify
+3.7,Manufacturer Management,Technical Verification,প্রযুক্তিগত যাচাই,True,"CC,GOV",Mapped source / runtime unverified,manufacturer_technical
+3.8,Manufacturer Management,Committee Management,কমিটি ব্যবস্থাপনা,True,"CC,GOV",Reserved / not implemented,
+3.9,Manufacturer Management,Committee Recommendation,কমিটির সুপারিশ,True,"CC,GOV",Mapped source / runtime unverified,manufacturer_recommend
+3.10,Manufacturer Management,Government Approval,সরকারি অনুমোদন,True,"CC,GOV",Mapped source / runtime unverified,manufacturer_government
+3.11,Manufacturer Management,Manufacturing License Issue,উৎপাদন লাইসেন্স ইস্যু,True,CC,Mapped source / runtime unverified,manufacturer_issue
+3.12,Manufacturer Management,Approved Institutions,অনুমোদিত প্রতিষ্ঠান,True,CC,Mapped source / runtime unverified,manufacturer_issued
+3.13,Manufacturer Management,Factory Account Creation,ফ্যাক্টরি অ্যাকাউন্ট তৈরি,True,CC,Mapped source / runtime unverified,users
+3.14,Manufacturer Management,Model Application,মডেল আবেদন,True,"CC,FAC,GOV",Reserved / not implemented,
+3.15,Manufacturer Management,Model Approval,মডেল অনুমোদন,True,"CC,FAC,GOV",Reserved / not implemented,
+3.16,Manufacturer Management,License Renewal,লাইসেন্স নবায়ন,True,"CC,FAC",Reserved / not implemented,
+3.17,Manufacturer Management,Institution Suspension and Cancellation,প্রতিষ্ঠান স্থগিত ও বাতিল,True,CC,Reserved / not implemented,
+4.1,Chassis Management,Chassis Number Generation,চেসিস নম্বর জেনারেশন,True,CC,Reserved / not implemented,
+4.2,Chassis Management,New Chassis Application,নতুন চেসিস আবেদন,True,"CC,FAC",Mapped source / runtime unverified,new_chassis
+4.3,Chassis Management,Chassis Allocation Application,চেসিস বরাদ্দ আবেদন,True,CC,Mapped source / runtime unverified,chassis
+4.4,Chassis Management,Chassis Allocation Approval,চেসিস বরাদ্দ অনুমোদন,True,CC,Mapped source / runtime unverified,chassis_approve
+4.5,Chassis Management,Allocated Chassis,বরাদ্দকৃত চেসিস,True,"CC,FAC",Mapped source / runtime unverified,chassis_registry
+4.6,Chassis Management,Chassis Registry,চেসিস রেজিস্ট্রি,True,CC,Mapped source / runtime unverified,chassis_registry
+4.7,Chassis Management,Unused Chassis,অব্যবহৃত চেসিস,True,"CC,FAC",Mapped source / runtime unverified,chassis_unused
+4.8,Chassis Management,Chassis Return Application,চেসিস ফেরত আবেদন,True,"CC,FAC",Reserved / not implemented,
+4.9,Chassis Management,Chassis Return Approval,চেসিস ফেরত অনুমোদন,True,CC,Reserved / not implemented,
+4.10,Chassis Management,Chassis Cancellation,চেসিস বাতিল,True,CC,Reserved / not implemented,
+4.11,Chassis Management,Chassis Tracking,চেসিস ট্র্যাকিং,True,"CC,FAC",Mapped source / runtime unverified,chassis
+4.12,Chassis Management,Chassis Payment and Allocation,চেসিস ফি ও বরাদ্দ,False,CC,Mapped source / runtime unverified,chassis_fee
+5.1,Manufacturing & Sales,New Production Entry,নতুন উৎপাদন এন্ট্রি,True,"CC,FAC",Mapped source / runtime unverified,production
+5.2,Manufacturing & Sales,Bulk Production Entry,Bulk Production Entry,True,"CC,FAC",Reserved / not implemented,
+5.3,Manufacturing & Sales,Produced Vehicles,উৎপাদিত যানবাহন,True,"CC,FAC",Mapped source / runtime unverified,produced
+5.4,Manufacturing & Sales,Production Batch,উৎপাদন ব্যাচ,True,"CC,FAC",Reserved / not implemented,
+5.5,Manufacturing & Sales,Quality Control,মান নিয়ন্ত্রণ,True,"CC,FAC",Mapped source / runtime unverified,production_qc
+5.6,Manufacturing & Sales,Defective Vehicles,ত্রুটিপূর্ণ যানবাহন,True,"CC,FAC",Reserved / not implemented,
+5.7,Manufacturing & Sales,Inventory Management,মজুদ ব্যবস্থাপনা,True,"CC,FAC",Mapped source / runtime unverified,inventory
+5.8,Manufacturing & Sales,New Sale,নতুন বিক্রয়,True,"CC,FAC",Mapped source / runtime unverified,sales
+5.9,Manufacturing & Sales,Sales List,বিক্রয় তালিকা,True,"CC,FAC",Mapped source / runtime unverified,sold
+5.10,Manufacturing & Sales,Buyer Information,ক্রেতার তথ্য,True,"CC,FAC",Reserved / not implemented,
+5.11,Manufacturing & Sales,Sale Certificate,বিক্রয় সনদ,True,"CC,FAC",Reserved / not implemented,
+5.12,Manufacturing & Sales,Sale Correction,বিক্রয় সংশোধন,True,"CC,FAC",Reserved / not implemented,
+5.13,Manufacturing & Sales,Registration Status,নিবন্ধন অবস্থা,True,"CC,FAC",Reserved / not implemented,
+6.1,E-Rickshaw Registration,New E-Rickshaw Registration,নতুন ই-রিকশা নিবন্ধন,True,"CC,CIT",Reserved / not implemented,
+6.2,E-Rickshaw Registration,Existing E-Rickshaw Registration,বিদ্যমান ই-রিকশা নিবন্ধন,True,"CC,CIT",Reserved / not implemented,
+6.3,E-Rickshaw Registration,Old Vehicle Survey,পুরোনো যানবাহন জরিপ,True,CC,Reserved / not implemented,
+6.4,E-Rickshaw Registration,Structural Modification,কাঠামোগত পরিবর্তন,True,CC,Reserved / not implemented,
+6.5,E-Rickshaw Registration,Vehicle Registry,যানবাহন রেজিস্ট্রি,True,"CC,CIT",Mapped source / runtime unverified,registration
+6.6,E-Rickshaw Registration,Registration Approval,নিবন্ধন অনুমোদন,True,CC,Mapped source / runtime unverified,license_review
+6.7,E-Rickshaw Registration,Registration Issue,নিবন্ধন ইস্যু,True,CC,Reserved / not implemented,
+6.8,E-Rickshaw Registration,Registration Renewal,নিবন্ধন নবায়ন,True,"CC,CIT",Reserved / not implemented,
+6.9,E-Rickshaw Registration,Ownership Transfer,মালিকানা পরিবর্তন,True,"CC,CIT",Reserved / not implemented,
+6.10,E-Rickshaw Registration,Insurance Information,বীমা তথ্য,True,"CC,CIT",Reserved / not implemented,
+6.11,E-Rickshaw Registration,Registration Cancellation,নিবন্ধন বাতিল,True,CC,Reserved / not implemented,
+6.12,E-Rickshaw Registration,Vehicle Verification,যানবাহন যাচাই,True,"CC,FAC,DMP,CIT,FIT",Mapped source / runtime unverified,registration
+6.13,E-Rickshaw Registration,Vehicle 360° Profile,Vehicle 360° Profile,True,"CC,DMP,CIT,FIT",Mapped source / runtime unverified,registration
+6.14,E-Rickshaw Registration,Formal License Application,ই-রিকশা লাইসেন্স আবেদন,False,CC,Mapped source / runtime unverified,license_review
+7.1,Fitness Management,Fitness Application,ফিটনেস আবেদন,True,"CC,CIT,FIT",Mapped source / runtime unverified,fitness
+7.2,Fitness Management,Inspection Center,পরিদর্শন কেন্দ্র,True,"CC,FIT",Reserved / not implemented,
+7.3,Fitness Management,Inspection Schedule,পরিদর্শন সময়সূচি,True,"CC,CIT,FIT",Mapped source / runtime unverified,fitness_schedule
+7.4,Fitness Management,Fitness Inspection,ফিটনেস পরিদর্শন,True,"CC,FIT",Mapped source / runtime unverified,fitness_inspect
+7.5,Fitness Management,Inspection Results,পরিদর্শন ফলাফল,True,"CC,DMP,FIT",Mapped source / runtime unverified,fitness_results
+7.6,Fitness Management,Reinspection,পুনঃপরিদর্শন,True,"CC,FIT",Mapped source / runtime unverified,reinspection
+7.7,Fitness Management,DMP Countersignature,DMP প্রতিস্বাক্ষর,True,"CC,DMP",Mapped source / runtime unverified,dmp
+7.8,Fitness Management,Fitness Certificate,ফিটনেস সার্টিফিকেট,True,"CC,DMP,CIT,FIT",Mapped source / runtime unverified,fitness_certified
+7.9,Fitness Management,Expired Fitness,মেয়াদোত্তীর্ণ ফিটনেস,True,CC,Reserved / not implemented,
+7.10,Fitness Management,Fitness History,ফিটনেস ইতিহাস,True,"CC,DMP,CIT,FIT",Mapped source / runtime unverified,fitness
+8.1,Driver Management,Driver License Application,ড্রাইভিং লাইসেন্স আবেদন,True,"CC,CIT",Reserved / not implemented,
+8.2,Driver Management,Driver Verification,চালকের তথ্য যাচাই,True,"CC,DMP",Reserved / not implemented,
+8.3,Driver Management,Driver List,চালক তালিকা,True,"CC,CIT,INF",Reserved / not implemented,
+8.4,Driver Management,Driver License Issue,ড্রাইভিং লাইসেন্স ইস্যু,True,CC,Reserved / not implemented,
+8.5,Driver Management,License Renewal,লাইসেন্স নবায়ন,True,"CC,CIT",Reserved / not implemented,
+8.6,Driver Management,Training Institution,প্রশিক্ষণ প্রতিষ্ঠান,True,"CC,INF",Reserved / not implemented,
+8.7,Driver Management,Driver Training,চালক প্রশিক্ষণ,True,"CC,CIT,INF",Reserved / not implemented,
+8.8,Driver Management,Training Certificate,প্রশিক্ষণ সনদ,True,"CC,CIT,INF",Reserved / not implemented,
+8.9,Driver Management,Driver Vehicle Link,চালক ও যানবাহন সংযুক্তি,True,"CC,CIT",Reserved / not implemented,
+8.10,Driver Management,Driver Card,চালক কার্ড,True,"CC,CIT",Reserved / not implemented,
+8.11,Driver Management,Driver History,চালকের ইতিহাস,True,CC,Reserved / not implemented,
+9.1,Zone & Route,Zone Management,জোন ব্যবস্থাপনা,True,"CC,DMP",Reserved / not implemented,
+9.2,Zone & Route,Ward Management,ওয়ার্ড ব্যবস্থাপনা,True,CC,Reserved / not implemented,
+9.3,Zone & Route,Vehicle Quota,যানবাহন কোটা,True,CC,Reserved / not implemented,
+9.4,Zone & Route,Remaining Quota,অবশিষ্ট কোটা,True,CC,Reserved / not implemented,
+9.5,Zone & Route,Approved Routes,অনুমোদিত রুট,True,"CC,DMP,CIT",Reserved / not implemented,
+9.6,Zone & Route,Prohibited Roads,নিষিদ্ধ সড়ক,True,"CC,DMP",Reserved / not implemented,
+9.7,Zone & Route,Route Permit,রুট পারমিট,True,"CC,DMP,CIT",Reserved / not implemented,
+9.8,Zone & Route,Zone Color,জোনভিত্তিক রং,True,CC,Reserved / not implemented,
+9.9,Zone & Route,Zone Number Code,জোনভিত্তিক নম্বর কোড,True,CC,Reserved / not implemented,
+9.10,Zone & Route,Speed Limit Configuration,গতিসীমা কনফিগারেশন,True,CC,Reserved / not implemented,
+10.1,DMP & Case Management,Vehicle Verification,যানবাহন যাচাই,True,"CC,DMP",Mapped source / runtime unverified,registration
+10.2,DMP & Case Management,Driver Verification,চালক যাচাই,True,"CC,DMP",Reserved / not implemented,
+10.3,DMP & Case Management,New Case,নতুন মামলা,True,"CC,DMP",Reserved / not implemented,
+10.4,DMP & Case Management,Case List,মামলা তালিকা,True,"CC,DMP,CIT",Reserved / not implemented,
+10.5,DMP & Case Management,Case Evidence,মামলার প্রমাণ,True,"CC,DMP",Reserved / not implemented,
+10.6,DMP & Case Management,Case Disposal,মামলা নিষ্পত্তি,True,CC,Reserved / not implemented,
+10.7,DMP & Case Management,Accident Information,দুর্ঘটনার তথ্য,True,"CC,DMP",Reserved / not implemented,
+10.8,DMP & Case Management,Mechanical Defects,যান্ত্রিক ত্রুটি,True,"CC,DMP",Reserved / not implemented,
+10.9,DMP & Case Management,Detained Vehicles,আটককৃত যানবাহন,True,"CC,DMP",Reserved / not implemented,
+10.10,DMP & Case Management,Vehicle Release,যানবাহন মুক্তির তথ্য,True,CC,Reserved / not implemented,
+10.11,DMP & Case Management,Offense Types,অপরাধের ধরন,True,CC,Reserved / not implemented,
+10.12,DMP & Case Management,Traffic Report,ট্রাফিক প্রতিবেদন,True,"CC,DMP",Reserved / not implemented,
+11.1,Charging & Parking,Charging Station Application,চার্জিং স্টেশন আবেদন,True,"CC,INF",Reserved / not implemented,
+11.2,Charging & Parking,Charging Station Approval,চার্জিং স্টেশন অনুমোদন,True,CC,Reserved / not implemented,
+11.3,Charging & Parking,Charging Station List,চার্জিং স্টেশন তালিকা,True,"CC,CIT,INF",Reserved / not implemented,
+11.4,Charging & Parking,Garage License,গ্যারেজ লাইসেন্স,True,"CC,INF",Reserved / not implemented,
+11.5,Charging & Parking,Parking Area,পার্কিং এলাকা,True,"CC,CIT,INF",Reserved / not implemented,
+11.6,Charging & Parking,Charging Capacity,চার্জিং সক্ষমতা,True,"CC,INF",Reserved / not implemented,
+11.7,Charging & Parking,Vehicle Link,যানবাহন সংযুক্তি,True,"CC,INF",Reserved / not implemented,
+11.8,Charging & Parking,Infrastructure Inspection,অবকাঠামো পরিদর্শন,True,CC,Reserved / not implemented,
+11.9,Charging & Parking,Battery Exchange Center,ব্যাটারি বিনিময় কেন্দ্র,True,"CC,INF",Reserved / not implemented,
+11.10,Charging & Parking,Battery Recycling,ব্যাটারি রিসাইক্লিং,True,"CC,INF",Reserved / not implemented,
+12.1,Revenue Management,Payable Fees,পরিশোধযোগ্য ফি,True,"CC,FAC,CIT,INF",Mapped source / runtime unverified,invoices_due
+12.2,Revenue Management,Fee Collection,ফি সংগ্রহ,True,"CC,CIT",Reserved / not implemented,
+12.3,Revenue Management,Registration Fee,নিবন্ধন ফি,True,CC,Reserved / not implemented,
+12.4,Revenue Management,Renewal Fee,নবায়ন ফি,True,CC,Reserved / not implemented,
+12.5,Revenue Management,Fitness Fee,ফিটনেস ফি,True,CC,Reserved / not implemented,
+12.6,Revenue Management,Other Approved Fees,অন্যান্য অনুমোদিত ফি,True,CC,Reserved / not implemented,
+12.7,Revenue Management,Transaction List,লেনদেনের তালিকা,True,"CC,FAC,CIT,INF",Mapped source / runtime unverified,invoices
+12.8,Revenue Management,Payment Verification,পেমেন্ট যাচাই,True,CC,Reserved / not implemented,
+12.9,Revenue Management,Bank Reconciliation,ব্যাংক সমন্বয়,True,CC,Mapped source / runtime unverified,reconciliation
+12.10,Revenue Management,Approved Refund,অনুমোদিত রিফান্ড,True,CC,Reserved / not implemented,
+12.11,Revenue Management,Revenue Summary,রাজস্ব সারাংশ,True,CC,Mapped source / runtime unverified,invoices
+13.1,Print Center,Registration Blue Book,নিবন্ধন ব্লু-বুক,True,"CC,CIT",Reserved / not implemented,
+13.2,Print Center,Owner Card,মালিক কার্ড,True,"CC,CIT",Reserved / not implemented,
+13.3,Print Center,Driver Card,চালক কার্ড,True,"CC,CIT",Reserved / not implemented,
+13.4,Print Center,Fitness Certificate,ফিটনেস সার্টিফিকেট,True,"CC,CIT,FIT",Reserved / not implemented,
+13.5,Print Center,Manufacturing License,উৎপাদন লাইসেন্স,True,"CC,FAC",Reserved / not implemented,
+13.6,Print Center,Chassis Allocation Order,চেসিস বরাদ্দ আদেশ,True,"CC,FAC",Reserved / not implemented,
+13.7,Print Center,Sale Certificate,বিক্রয় সনদ,True,"CC,FAC",Reserved / not implemented,
+13.8,Print Center,Route Permit,রুট পারমিট,True,"CC,CIT",Reserved / not implemented,
+13.9,Print Center,QR and License Plate,QR ও নম্বরপ্লেট,True,CC,Mapped source / runtime unverified,plates
+13.10,Print Center,Plate Inventory,প্লেট ইনভেন্টরি,True,CC,Reserved / not implemented,
+13.11,Print Center,Reissue,পুনরায় ইস্যু,True,CC,Reserved / not implemented,
+13.12,Print Center,Payment Receipt,পেমেন্ট রসিদ,True,"CC,FAC,CIT,INF",Reserved / not implemented,
+13.13,Print Center,Print History,প্রিন্ট ইতিহাস,True,CC,Mapped source / runtime unverified,plates
+13.14,Print Center,Secure Print Queue,নিরাপদ প্রিন্ট তালিকা,False,CC,Mapped source / runtime unverified,print_queue
+13.15,Print Center,Security Quality Control,নিরাপত্তা ও মান যাচাই,False,CC,Mapped source / runtime unverified,print_qc
+13.16,Print Center,Dispatch and Delivery,প্রেরণ ও বিতরণ,False,CC,Mapped source / runtime unverified,delivery
+14.1,Reports,Administrative Reports,প্রশাসনিক প্রতিবেদন,True,CC,Mapped source / runtime unverified,report_all
+14.2,Reports,Manufacturer Reports,উৎপাদনকারী প্রতিবেদন,True,"CC,FAC,GOV",Mapped source / runtime unverified,report_manufacturer
+14.3,Reports,Chassis Reports,চেসিস প্রতিবেদন,True,"CC,FAC",Mapped source / runtime unverified,report_chassis
+14.4,Reports,Production Reports,উৎপাদন প্রতিবেদন,True,"CC,FAC",Mapped source / runtime unverified,report_production
+14.5,Reports,Sales Reports,বিক্রয় প্রতিবেদন,True,"CC,FAC",Mapped source / runtime unverified,report_sales
+14.6,Reports,Registration Reports,নিবন্ধন প্রতিবেদন,True,CC,Mapped source / runtime unverified,report_license
+14.7,Reports,Fitness Reports,ফিটনেস প্রতিবেদন,True,"CC,DMP,FIT",Mapped source / runtime unverified,report_fitness
+14.8,Reports,Driver Reports,চালক প্রতিবেদন,True,"CC,INF",Reserved / not implemented,
+14.9,Reports,DMP Reports,DMP প্রতিবেদন,True,"CC,DMP",Reserved / not implemented,
+14.10,Reports,Revenue Reports,রাজস্ব প্রতিবেদন,True,CC,Mapped source / runtime unverified,report_revenue
+14.11,Reports,Zone Reports,জোনভিত্তিক প্রতিবেদন,True,CC,Reserved / not implemented,
+14.12,Reports,Infrastructure Reports,অবকাঠামো প্রতিবেদন,True,"CC,INF",Reserved / not implemented,
+14.13,Reports,Vehicle Age Reports,আয়ুষ্কাল প্রতিবেদন,True,CC,Reserved / not implemented,
+15.1,System Configuration,Corporation Settings,কর্পোরেশন সেটিংস,True,CC,Reserved / not implemented,
+15.2,System Configuration,Vehicle Types,যানবাহনের ধরন,True,CC,Reserved / not implemented,
+15.3,System Configuration,Technical Specifications,প্রযুক্তিগত স্পেসিফিকেশন,True,CC,Reserved / not implemented,
+15.4,System Configuration,Fee and VAT/TAX,ফি ও VAT/TAX,True,CC,Mapped source / runtime unverified,fees
+15.5,System Configuration,Gazette and Policies,গেজেট ও নীতিমালা,True,CC,Reserved / not implemented,
+15.6,System Configuration,Approval Stages,অনুমোদন ধাপ,True,CC,Reserved / not implemented,
+15.7,System Configuration,Financial Year,অর্থবছর,True,CC,Reserved / not implemented,
+15.8,System Configuration,Working Days and Holidays,কর্মদিবস ও ছুটি,True,CC,Reserved / not implemented,
+15.9,System Configuration,Number Generation,নম্বর জেনারেশন,True,CC,Reserved / not implemented,
+15.10,System Configuration,Bank Settings,ব্যাংক সেটিংস,True,CC,Reserved / not implemented,
+15.11,System Configuration,Payment Gateway,পেমেন্ট গেটওয়ে,True,CC,Reserved / not implemented,
+15.12,System Configuration,SMS and Notifications,SMS ও নোটিফিকেশন,True,CC,Reserved / not implemented,
+15.13,System Configuration,Public Application Controls,পাবলিক আবেদন নিয়ন্ত্রণ,True,CC,Reserved / not implemented,
+15.14,System Configuration,Document Templates,ডকুমেন্ট টেমপ্লেট,True,CC,Reserved / not implemented,
+15.15,System Configuration,Appearance & Branding / Logo Management,লোগো ও ব্র্যান্ডিং ব্যবস্থাপনা,False,CC,Mapped source / runtime unverified,branding
+16.1,User & Security Management,Create User,ব্যবহারকারী তৈরি,True,CC,Mapped source / runtime unverified,users
+16.2,User & Security Management,User List,ব্যবহারকারী তালিকা,True,CC,Mapped source / runtime unverified,users
+16.3,User & Security Management,User Types,User Type ব্যবস্থাপনা,True,CC,Reserved / not implemented,
+16.4,User & Security Management,Organization Management,Organization ব্যবস্থাপনা,True,CC,Mapped source / runtime unverified,organizations
+16.5,User & Security Management,Designation Management,Designation ব্যবস্থাপনা,True,CC,Reserved / not implemented,
+16.6,User & Security Management,Role Management,Role ব্যবস্থাপনা,True,CC,Mapped source / runtime unverified,roles
+16.7,User & Security Management,Role Template,Role Template,True,CC,Reserved / not implemented,
+16.8,User & Security Management,Menu and Submenu Management,মেনু ও সাবমেনু ব্যবস্থাপনা,True,CC,Mapped source / runtime unverified,menus
+16.9,User & Security Management,Page Access,পেজ অ্যাক্সেস,True,CC,Mapped source / runtime unverified,roles
+16.10,User & Security Management,Action Permission,Action Permission,True,CC,Mapped source / runtime unverified,roles
+16.11,User & Security Management,User Permission,ব্যবহারকারীভিত্তিক অনুমতি,True,CC,Reserved / not implemented,
+16.12,User & Security Management,Data Access,ডেটা অ্যাক্সেস,True,CC,Reserved / not implemented,
+16.13,User & Security Management,Field Permission,Field Permission,True,CC,Reserved / not implemented,
+16.14,User & Security Management,Dashboard Configuration,ড্যাশবোর্ড কনফিগারেশন,True,CC,Reserved / not implemented,
+16.15,User & Security Management,Permission Change History,অনুমতি পরিবর্তনের ইতিহাস,True,CC,Reserved / not implemented,
+16.16,User & Security Management,Activity Log,কার্যক্রম লগ,True,CC,Mapped source / runtime unverified,audit
+16.17,User & Security Management,Password Reset,পাসওয়ার্ড রিসেট,True,CC,Reserved / not implemented,
+16.18,User & Security Management,Session Management,Session Management,True,CC,Reserved / not implemented,
+16.19,User & Security Management,System Health,System Health,True,CC,Reserved / not implemented,
+16.20,User & Security Management,My Profile,আমার প্রোফাইল,True,"CC,FAC,DMP,CIT,FIT,GOV,INF",Mapped source / runtime unverified,profile
+16.21,User & Security Management,Change Password,পাসওয়ার্ড পরিবর্তন,True,"CC,FAC,DMP,CIT,FIT,GOV,INF",Mapped source / runtime unverified,password

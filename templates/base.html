@@ -1,0 +1,23 @@
+{% load static %}<!doctype html>
+<html lang="{% if bn %}bn{% else %}en{% endif %}" data-theme="{{ theme }}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ title }} | DSCC E-Rickshaw</title><link rel="stylesheet" href="{% static 'dscc.css' %}"><script defer src="{% static 'dscc.js' %}"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  {% if master_session or citizen_session %}<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">☰</button>{% endif %}
+  <a class="brand" href="{% if master_session %}{% url 'master_dashboard' %}{% elif citizen_session %}{% url 'citizen_dashboard' %}{% else %}{% url 'home' %}{% endif %}">
+  {% include 'components/logo.html' %}<span><strong>{{ brand_name }}</strong><small>Smart E-Rickshaw Management System</small></span></a>
+  <div class="top-actions"><form method="post" action="{% url 'language' %}">{% csrf_token %}<button type="submit" name="lang" value="{% if bn %}en{% else %}bn{% endif %}" class="header-btn">{% if bn %}English{% else %}বাংলা{% endif %}</button></form>
+  {% if user.is_authenticated %}<span class="user-name">{{ user.get_short_name|default:user.username }}</span><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="header-btn">Sign out</button></form>{% endif %}</div>
+</header>
+<div class="shell {% if not master_session and not citizen_session %}public-shell{% endif %}">
+  {% if master_session %}<aside class="sidebar" id="sidebar"><div class="workspace"><small>MASTER WORKSPACE</small><strong>{% if user.is_superuser %}Super Admin{% else %}{{ user.role.name }}{% endif %}</strong><span>{{ user.organization.name }}</span></div><label class="nav-search-label" for="nav-search">Find a menu</label><input class="nav-search" id="nav-search" placeholder="Search navigation"><nav aria-label="Master navigation">{% for group in nav_groups %}<details class="nav-group" {% if forloop.first %}open{% endif %}><summary>{{ group.name }}</summary>{% for item in group.items %}<a href="{% url 'master_menu' item.code %}" {% if request.resolver_match.kwargs.code == item.code %}aria-current="page"{% endif %}>{{ item.code }} · {{ item.name }}</a>{% endfor %}</details>{% endfor %}</nav></aside>
+  {% elif citizen_session %}<aside class="sidebar" id="sidebar"><div class="workspace"><small>CITIZEN SERVICES</small><strong>{{ user.get_short_name|default:user.username }}</strong></div><nav aria-label="Citizen navigation"><a href="{% url 'citizen_dashboard' %}">My dashboard</a><a href="{% url 'vehicle_register' %}">Initial vehicle registration</a><a href="{% url 'citizen_services' 'applications' %}">My applications / fitness / license</a><a href="{% url 'citizen_services' 'vehicles' %}">My vehicles</a><a href="{% url 'citizen_services' 'payments' %}">Fees and payments</a><a href="{% url 'citizen_services' 'documents' %}">My documents</a><a href="{% url 'citizen_services' 'delivery' %}">Plate delivery</a><a href="{% url 'citizen_services' 'profile' %}">My profile</a><a href="{% url 'citizen_services' 'password' %}">Change password</a></nav></aside>{% endif %}
+  <main id="main" class="content">
+  <div class="uat-banner"><strong>LOCAL UAT · Not an official service</strong><span>Fictional data and simulated payments only.</span></div>
+  {% for message in messages %}<div role="status" class="message {{ message.tags }}">{{ message }}</div>{% endfor %}
+  {% block content %}{% endblock %}
+  </main>
+</div>
+<footer class="footer">Dhaka South City Corporation <span>Development release · RK Software Bangladesh Limited</span></footer>
+</body></html>

@@ -1,0 +1,33 @@
+from django.urls import path
+from apps.core import views
+
+urlpatterns = [
+ path('',views.citizen_login,name='home'),
+ path('citizen/login/',views.citizen_login,name='citizen_login'),
+ path('master/login/',views.master_login,name='master_login'),
+ path('logout/',views.sign_out,name='logout'),
+ path('language/',views.language,name='language'),
+ path('citizen/register/',views.citizen_register,name='citizen_register'),
+ path('manufacturer/apply/',views.manufacturer_apply,name='manufacturer_apply'),
+ path('track/',views.track,name='track'),
+ path('verify/',views.verify_search,name='verify_search'),
+ path('verify/<uuid:token>/',views.verify,name='verify'),
+ path('branding/logo/',views.logo,name='logo'),
+ path('master/',views.master_dashboard,name='master_dashboard'),
+ path('master/menu/<str:code>/',views.master_menu,name='master_menu'),
+ path('citizen/',views.citizen_dashboard,name='citizen_dashboard'),
+ path('citizen/vehicle/register/',views.vehicle_register,name='vehicle_register'),
+ path('citizen/services/<str:section>/',views.citizen_services,name='citizen_services'),
+ path('applications/<uuid:reference>/',views.application_detail,name='application_detail'),
+ path('applications/<uuid:reference>/<str:action>/',views.application_action,name='application_action'),
+ path('chassis/<int:pk>/<str:action>/',views.chassis_action,name='chassis_action'),
+ path('master/reconcile/<int:pk>/prepare/',views.reconcile_prepare,name='reconcile_prepare'),
+ path('master/reconcile/<int:pk>/approve/',views.reconcile_approve,name='reconcile_approve'),
+ path('master/user/<int:pk>/toggle/',views.user_toggle,name='user_toggle'),
+ path('master/role/<int:pk>/',views.role_edit,name='role_edit'),
+ path('master/menu-edit/<int:pk>/',views.menu_edit,name='menu_edit'),
+ path('master/fee/<int:pk>/',views.fee_edit,name='fee_edit'),
+ path('document/<uuid:reference>/<str:kind>/',views.document,name='document'),
+ path('receipt/<uuid:reference>/',views.receipt,name='receipt'),
+ path('qr/<uuid:token>/',views.qr_image,name='qr_image'),
+]

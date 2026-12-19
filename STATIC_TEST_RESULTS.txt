@@ -1,0 +1,24 @@
+DSCC Django/MySQL development release 0.1 — verification scope
+
+PASSED: Python bytecode compilation (all supplied Python source).
+PASSED: JavaScript parse check with node --check.
+PASSED: 7 offline rule/catalog tests (see below).
+PASSED: source document verification: 189 original Bengali labels and source eligibility lists match the prior Master Menu Word document exactly; 16 parent groups; 6 prior additions; unique codes.
+PASSED: static URL and template references: 28 named URLs, 28 HTML files, all referenced template files and named URL strings exist.
+Catalog: 195 entries, 71 mapped source destinations (55 unique handler/page types), 124 reserved. A mapped page is not evidence of complete implementation or runtime correctness.
+
+NOT RUN: Django system checks, migration execution, MySQL import, Django integration tests, HTTP/browser functionality, responsive rendering, full permission/security, concurrency, or cPanel deployment. Dependency download unavailable; Django and MySQL server are not installed here. The initial migration was derived from source and must be validated locally. No complete schema dump has been generated. No payment gateway code or production credentials are included.
+
+Offline unit test output:
+test_catalog_and_role_grants (test_workflow.WorkflowTests.test_catalog_and_role_grants) ... ok
+test_chassis (test_workflow.WorkflowTests.test_chassis) ... ok
+test_fee_snapshot_stages (test_workflow.WorkflowTests.test_fee_snapshot_stages) ... ok
+test_license_full_path (test_workflow.WorkflowTests.test_license_full_path) ... ok
+test_manufacturer (test_workflow.WorkflowTests.test_manufacturer) ... ok
+test_no_early_approval (test_workflow.WorkflowTests.test_no_early_approval) ... ok
+test_reinspection_and_reprint (test_workflow.WorkflowTests.test_reinspection_and_reprint) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

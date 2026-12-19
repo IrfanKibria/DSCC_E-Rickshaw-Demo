@@ -1,0 +1,2704 @@
+[
+  {
+    "code": "1.1",
+    "parent": 1,
+    "main_en": "Dashboard",
+    "main_bn": "ড্যাশবোর্ড",
+    "en": "Administrative Dashboard",
+    "bn": "প্রশাসনিক ড্যাশবোর্ড",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "dashboard"
+  },
+  {
+    "code": "1.2",
+    "parent": 1,
+    "main_en": "Dashboard",
+    "main_bn": "ড্যাশবোর্ড",
+    "en": "Activity Summary",
+    "bn": "কার্যক্রমের সারাংশ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "DMP",
+      "CIT",
+      "FIT",
+      "GOV",
+      "INF"
+    ],
+    "page": "dashboard"
+  },
+  {
+    "code": "1.3",
+    "parent": 1,
+    "main_en": "Dashboard",
+    "main_bn": "ড্যাশবোর্ড",
+    "en": "Pending Activities",
+    "bn": "অপেক্ষমাণ কার্যক্রম",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "DMP",
+      "FIT",
+      "GOV",
+      "INF"
+    ],
+    "page": "work"
+  },
+  {
+    "code": "1.4",
+    "parent": 1,
+    "main_en": "Dashboard",
+    "main_bn": "ড্যাশবোর্ড",
+    "en": "Notifications",
+    "bn": "নোটিফিকেশন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "DMP",
+      "CIT",
+      "FIT",
+      "GOV",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "2.1",
+    "parent": 2,
+    "main_en": "Application Management",
+    "main_bn": "আবেদন ব্যবস্থাপনা",
+    "en": "All Applications",
+    "bn": "সকল আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "CIT",
+      "INF"
+    ],
+    "page": "applications"
+  },
+  {
+    "code": "2.2",
+    "parent": 2,
+    "main_en": "Application Management",
+    "main_bn": "আবেদন ব্যবস্থাপনা",
+    "en": "New Application",
+    "bn": "নতুন আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "2.3",
+    "parent": 2,
+    "main_en": "Application Management",
+    "main_bn": "আবেদন ব্যবস্থাপনা",
+    "en": "Application Review",
+    "bn": "আবেদন যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "work"
+  },
+  {
+    "code": "2.4",
+    "parent": 2,
+    "main_en": "Application Management",
+    "main_bn": "আবেদন ব্যবস্থাপনা",
+    "en": "Application Correction",
+    "bn": "আবেদন সংশোধন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "CIT",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "2.5",
+    "parent": 2,
+    "main_en": "Application Management",
+    "main_bn": "আবেদন ব্যবস্থাপনা",
+    "en": "Appeal Application",
+    "bn": "আপিল আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "2.6",
+    "parent": 2,
+    "main_en": "Application Management",
+    "main_bn": "আবেদন ব্যবস্থাপনা",
+    "en": "Application Tracking",
+    "bn": "আবেদন ট্র্যাকিং",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "CIT",
+      "INF"
+    ],
+    "page": "applications"
+  },
+  {
+    "code": "3.1",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "New Institution Application Entry",
+    "bn": "নতুন প্রতিষ্ঠান আবেদন এন্ট্রি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.2",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Manufacturer Application",
+    "bn": "উৎপাদনকারী প্রতিষ্ঠানের আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "GOV"
+    ],
+    "page": "manufacturer"
+  },
+  {
+    "code": "3.3",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Organization Profile",
+    "bn": "প্রতিষ্ঠানের প্রোফাইল",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.4",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Factory Information",
+    "bn": "কারখানার তথ্য",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.5",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Organization Documents",
+    "bn": "প্রতিষ্ঠানের নথিপত্র",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "GOV"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.6",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Institution Verification",
+    "bn": "প্রতিষ্ঠান যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "manufacturer"
+  },
+  {
+    "code": "3.7",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Technical Verification",
+    "bn": "প্রযুক্তিগত যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "GOV"
+    ],
+    "page": "manufacturer"
+  },
+  {
+    "code": "3.8",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Committee Management",
+    "bn": "কমিটি ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "GOV"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.9",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Committee Recommendation",
+    "bn": "কমিটির সুপারিশ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "GOV"
+    ],
+    "page": "manufacturer"
+  },
+  {
+    "code": "3.10",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Government Approval",
+    "bn": "সরকারি অনুমোদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "GOV"
+    ],
+    "page": "manufacturer"
+  },
+  {
+    "code": "3.11",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Manufacturing License Issue",
+    "bn": "উৎপাদন লাইসেন্স ইস্যু",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "manufacturer"
+  },
+  {
+    "code": "3.12",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Approved Institutions",
+    "bn": "অনুমোদিত প্রতিষ্ঠান",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "manufacturer"
+  },
+  {
+    "code": "3.13",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Factory Account Creation",
+    "bn": "ফ্যাক্টরি অ্যাকাউন্ট তৈরি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "users"
+  },
+  {
+    "code": "3.14",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Model Application",
+    "bn": "মডেল আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "GOV"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.15",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Model Approval",
+    "bn": "মডেল অনুমোদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "GOV"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.16",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "License Renewal",
+    "bn": "লাইসেন্স নবায়ন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "3.17",
+    "parent": 3,
+    "main_en": "Manufacturer Management",
+    "main_bn": "উৎপাদনকারী প্রতিষ্ঠান",
+    "en": "Institution Suspension and Cancellation",
+    "bn": "প্রতিষ্ঠান স্থগিত ও বাতিল",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "4.1",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Number Generation",
+    "bn": "চেসিস নম্বর জেনারেশন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "chassis"
+  },
+  {
+    "code": "4.2",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "New Chassis Application",
+    "bn": "নতুন চেসিস আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "new_chassis"
+  },
+  {
+    "code": "4.3",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Allocation Application",
+    "bn": "চেসিস বরাদ্দ আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "chassis"
+  },
+  {
+    "code": "4.4",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Allocation Approval",
+    "bn": "চেসিস বরাদ্দ অনুমোদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "chassis"
+  },
+  {
+    "code": "4.5",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Allocated Chassis",
+    "bn": "বরাদ্দকৃত চেসিস",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "chassis_registry"
+  },
+  {
+    "code": "4.6",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Registry",
+    "bn": "চেসিস রেজিস্ট্রি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "chassis_registry"
+  },
+  {
+    "code": "4.7",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Unused Chassis",
+    "bn": "অব্যবহৃত চেসিস",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "chassis_registry"
+  },
+  {
+    "code": "4.8",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Return Application",
+    "bn": "চেসিস ফেরত আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "4.9",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Return Approval",
+    "bn": "চেসিস ফেরত অনুমোদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "4.10",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Cancellation",
+    "bn": "চেসিস বাতিল",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "4.11",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Tracking",
+    "bn": "চেসিস ট্র্যাকিং",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "chassis"
+  },
+  {
+    "code": "4.12",
+    "parent": 4,
+    "main_en": "Chassis Management",
+    "main_bn": "চেসিস ব্যবস্থাপনা",
+    "en": "Chassis Payment and Allocation",
+    "bn": "চেসিস ফি ও বরাদ্দ",
+    "baseline": false,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "chassis"
+  },
+  {
+    "code": "5.1",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "New Production Entry",
+    "bn": "নতুন উৎপাদন এন্ট্রি",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "production"
+  },
+  {
+    "code": "5.2",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Bulk Production Entry",
+    "bn": "Bulk Production Entry",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "5.3",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Produced Vehicles",
+    "bn": "উৎপাদিত যানবাহন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "production"
+  },
+  {
+    "code": "5.4",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Production Batch",
+    "bn": "উৎপাদন ব্যাচ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "5.5",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Quality Control",
+    "bn": "মান নিয়ন্ত্রণ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "production"
+  },
+  {
+    "code": "5.6",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Defective Vehicles",
+    "bn": "ত্রুটিপূর্ণ যানবাহন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "5.7",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Inventory Management",
+    "bn": "মজুদ ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "production"
+  },
+  {
+    "code": "5.8",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "New Sale",
+    "bn": "নতুন বিক্রয়",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "production"
+  },
+  {
+    "code": "5.9",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Sales List",
+    "bn": "বিক্রয় তালিকা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "production"
+  },
+  {
+    "code": "5.10",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Buyer Information",
+    "bn": "ক্রেতার তথ্য",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "5.11",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Sale Certificate",
+    "bn": "বিক্রয় সনদ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "5.12",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Sale Correction",
+    "bn": "বিক্রয় সংশোধন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "5.13",
+    "parent": 5,
+    "main_en": "Manufacturing & Sales",
+    "main_bn": "উৎপাদন ও বিক্রয়",
+    "en": "Registration Status",
+    "bn": "নিবন্ধন অবস্থা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.1",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "New E-Rickshaw Registration",
+    "bn": "নতুন ই-রিকশা নিবন্ধন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "6.2",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Existing E-Rickshaw Registration",
+    "bn": "বিদ্যমান ই-রিকশা নিবন্ধন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.3",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Old Vehicle Survey",
+    "bn": "পুরোনো যানবাহন জরিপ",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.4",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Structural Modification",
+    "bn": "কাঠামোগত পরিবর্তন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.5",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Vehicle Registry",
+    "bn": "যানবাহন রেজিস্ট্রি",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "6.6",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Registration Approval",
+    "bn": "নিবন্ধন অনুমোদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "6.7",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Registration Issue",
+    "bn": "নিবন্ধন ইস্যু",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "6.8",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Registration Renewal",
+    "bn": "নিবন্ধন নবায়ন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.9",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Ownership Transfer",
+    "bn": "মালিকানা পরিবর্তন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.10",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Insurance Information",
+    "bn": "বীমা তথ্য",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.11",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Registration Cancellation",
+    "bn": "নিবন্ধন বাতিল",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "6.12",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Vehicle Verification",
+    "bn": "যানবাহন যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "DMP",
+      "CIT",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "6.13",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Vehicle 360° Profile",
+    "bn": "Vehicle 360° Profile",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "CIT",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "6.14",
+    "parent": 6,
+    "main_en": "E-Rickshaw Registration",
+    "main_bn": "ই-রিকশা নিবন্ধন",
+    "en": "Formal License Application",
+    "bn": "ই-রিকশা লাইসেন্স আবেদন",
+    "baseline": false,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.1",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Fitness Application",
+    "bn": "ফিটনেস আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.2",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Inspection Center",
+    "bn": "পরিদর্শন কেন্দ্র",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "7.3",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Inspection Schedule",
+    "bn": "পরিদর্শন সময়সূচি",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.4",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Fitness Inspection",
+    "bn": "ফিটনেস পরিদর্শন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.5",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Inspection Results",
+    "bn": "পরিদর্শন ফলাফল",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.6",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Reinspection",
+    "bn": "পুনঃপরিদর্শন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.7",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "DMP Countersignature",
+    "bn": "DMP প্রতিস্বাক্ষর",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.8",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Fitness Certificate",
+    "bn": "ফিটনেস সার্টিফিকেট",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "CIT",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "7.9",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Expired Fitness",
+    "bn": "মেয়াদোত্তীর্ণ ফিটনেস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "7.10",
+    "parent": 7,
+    "main_en": "Fitness Management",
+    "main_bn": "ফিটনেস ব্যবস্থাপনা",
+    "en": "Fitness History",
+    "bn": "ফিটনেস ইতিহাস",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "CIT",
+      "FIT"
+    ],
+    "page": "registration"
+  },
+  {
+    "code": "8.1",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver License Application",
+    "bn": "ড্রাইভিং লাইসেন্স আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.2",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver Verification",
+    "bn": "চালকের তথ্য যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.3",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver List",
+    "bn": "চালক তালিকা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.4",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver License Issue",
+    "bn": "ড্রাইভিং লাইসেন্স ইস্যু",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.5",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "License Renewal",
+    "bn": "লাইসেন্স নবায়ন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.6",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Training Institution",
+    "bn": "প্রশিক্ষণ প্রতিষ্ঠান",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.7",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver Training",
+    "bn": "চালক প্রশিক্ষণ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.8",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Training Certificate",
+    "bn": "প্রশিক্ষণ সনদ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.9",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver Vehicle Link",
+    "bn": "চালক ও যানবাহন সংযুক্তি",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.10",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver Card",
+    "bn": "চালক কার্ড",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "8.11",
+    "parent": 8,
+    "main_en": "Driver Management",
+    "main_bn": "চালক ব্যবস্থাপনা",
+    "en": "Driver History",
+    "bn": "চালকের ইতিহাস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.1",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Zone Management",
+    "bn": "জোন ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.2",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Ward Management",
+    "bn": "ওয়ার্ড ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.3",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Vehicle Quota",
+    "bn": "যানবাহন কোটা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.4",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Remaining Quota",
+    "bn": "অবশিষ্ট কোটা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.5",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Approved Routes",
+    "bn": "অনুমোদিত রুট",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.6",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Prohibited Roads",
+    "bn": "নিষিদ্ধ সড়ক",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.7",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Route Permit",
+    "bn": "রুট পারমিট",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.8",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Zone Color",
+    "bn": "জোনভিত্তিক রং",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.9",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Zone Number Code",
+    "bn": "জোনভিত্তিক নম্বর কোড",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "9.10",
+    "parent": 9,
+    "main_en": "Zone & Route",
+    "main_bn": "জোন ও রুট",
+    "en": "Speed Limit Configuration",
+    "bn": "গতিসীমা কনফিগারেশন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.1",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Vehicle Verification",
+    "bn": "যানবাহন যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.2",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Driver Verification",
+    "bn": "চালক যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.3",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "New Case",
+    "bn": "নতুন মামলা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.4",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Case List",
+    "bn": "মামলা তালিকা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.5",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Case Evidence",
+    "bn": "মামলার প্রমাণ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.6",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Case Disposal",
+    "bn": "মামলা নিষ্পত্তি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.7",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Accident Information",
+    "bn": "দুর্ঘটনার তথ্য",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.8",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Mechanical Defects",
+    "bn": "যান্ত্রিক ত্রুটি",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.9",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Detained Vehicles",
+    "bn": "আটককৃত যানবাহন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.10",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Vehicle Release",
+    "bn": "যানবাহন মুক্তির তথ্য",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.11",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Offense Types",
+    "bn": "অপরাধের ধরন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "10.12",
+    "parent": 10,
+    "main_en": "DMP & Case Management",
+    "main_bn": "ডিএমপি ও মামলা",
+    "en": "Traffic Report",
+    "bn": "ট্রাফিক প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.1",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Charging Station Application",
+    "bn": "চার্জিং স্টেশন আবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.2",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Charging Station Approval",
+    "bn": "চার্জিং স্টেশন অনুমোদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.3",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Charging Station List",
+    "bn": "চার্জিং স্টেশন তালিকা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.4",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Garage License",
+    "bn": "গ্যারেজ লাইসেন্স",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.5",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Parking Area",
+    "bn": "পার্কিং এলাকা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.6",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Charging Capacity",
+    "bn": "চার্জিং সক্ষমতা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.7",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Vehicle Link",
+    "bn": "যানবাহন সংযুক্তি",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.8",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Infrastructure Inspection",
+    "bn": "অবকাঠামো পরিদর্শন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.9",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Battery Exchange Center",
+    "bn": "ব্যাটারি বিনিময় কেন্দ্র",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "11.10",
+    "parent": 11,
+    "main_en": "Charging & Parking",
+    "main_bn": "চার্জিং ও পার্কিং",
+    "en": "Battery Recycling",
+    "bn": "ব্যাটারি রিসাইক্লিং",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "12.1",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Payable Fees",
+    "bn": "পরিশোধযোগ্য ফি",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "CIT",
+      "INF"
+    ],
+    "page": "invoices"
+  },
+  {
+    "code": "12.2",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Fee Collection",
+    "bn": "ফি সংগ্রহ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "12.3",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Registration Fee",
+    "bn": "নিবন্ধন ফি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "12.4",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Renewal Fee",
+    "bn": "নবায়ন ফি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "12.5",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Fitness Fee",
+    "bn": "ফিটনেস ফি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "12.6",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Other Approved Fees",
+    "bn": "অন্যান্য অনুমোদিত ফি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "12.7",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Transaction List",
+    "bn": "লেনদেনের তালিকা",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "CIT",
+      "INF"
+    ],
+    "page": "invoices"
+  },
+  {
+    "code": "12.8",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Payment Verification",
+    "bn": "পেমেন্ট যাচাই",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "invoices"
+  },
+  {
+    "code": "12.9",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Bank Reconciliation",
+    "bn": "ব্যাংক সমন্বয়",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "reconciliation"
+  },
+  {
+    "code": "12.10",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Approved Refund",
+    "bn": "অনুমোদিত রিফান্ড",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "12.11",
+    "parent": 12,
+    "main_en": "Revenue Management",
+    "main_bn": "রাজস্ব ব্যবস্থাপনা",
+    "en": "Revenue Summary",
+    "bn": "রাজস্ব সারাংশ",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "invoices"
+  },
+  {
+    "code": "13.1",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Registration Blue Book",
+    "bn": "নিবন্ধন ব্লু-বুক",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.2",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Owner Card",
+    "bn": "মালিক কার্ড",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.3",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Driver Card",
+    "bn": "চালক কার্ড",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.4",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Fitness Certificate",
+    "bn": "ফিটনেস সার্টিফিকেট",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT",
+      "FIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.5",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Manufacturing License",
+    "bn": "উৎপাদন লাইসেন্স",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.6",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Chassis Allocation Order",
+    "bn": "চেসিস বরাদ্দ আদেশ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.7",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Sale Certificate",
+    "bn": "বিক্রয় সনদ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.8",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Route Permit",
+    "bn": "রুট পারমিট",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "CIT"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.9",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "QR and License Plate",
+    "bn": "QR ও নম্বরপ্লেট",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "plates"
+  },
+  {
+    "code": "13.10",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Plate Inventory",
+    "bn": "প্লেট ইনভেন্টরি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.11",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Reissue",
+    "bn": "পুনরায় ইস্যু",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.12",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Payment Receipt",
+    "bn": "পেমেন্ট রসিদ",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "CIT",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "13.13",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Print History",
+    "bn": "প্রিন্ট ইতিহাস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "plates"
+  },
+  {
+    "code": "13.14",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Secure Print Queue",
+    "bn": "নিরাপদ প্রিন্ট তালিকা",
+    "baseline": false,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "plates"
+  },
+  {
+    "code": "13.15",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Security Quality Control",
+    "bn": "নিরাপত্তা ও মান যাচাই",
+    "baseline": false,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "plates"
+  },
+  {
+    "code": "13.16",
+    "parent": 13,
+    "main_en": "Print Center",
+    "main_bn": "প্রিন্ট সেন্টার",
+    "en": "Dispatch and Delivery",
+    "bn": "প্রেরণ ও বিতরণ",
+    "baseline": false,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "plates"
+  },
+  {
+    "code": "14.1",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Administrative Reports",
+    "bn": "প্রশাসনিক প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.2",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Manufacturer Reports",
+    "bn": "উৎপাদনকারী প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "GOV"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.3",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Chassis Reports",
+    "bn": "চেসিস প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.4",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Production Reports",
+    "bn": "উৎপাদন প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.5",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Sales Reports",
+    "bn": "বিক্রয় প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.6",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Registration Reports",
+    "bn": "নিবন্ধন প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.7",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Fitness Reports",
+    "bn": "ফিটনেস প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP",
+      "FIT"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.8",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Driver Reports",
+    "bn": "চালক প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "14.9",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "DMP Reports",
+    "bn": "DMP প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "DMP"
+    ],
+    "page": ""
+  },
+  {
+    "code": "14.10",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Revenue Reports",
+    "bn": "রাজস্ব প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "report"
+  },
+  {
+    "code": "14.11",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Zone Reports",
+    "bn": "জোনভিত্তিক প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "14.12",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Infrastructure Reports",
+    "bn": "অবকাঠামো প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "INF"
+    ],
+    "page": ""
+  },
+  {
+    "code": "14.13",
+    "parent": 14,
+    "main_en": "Reports",
+    "main_bn": "প্রতিবেদন",
+    "en": "Vehicle Age Reports",
+    "bn": "আয়ুষ্কাল প্রতিবেদন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.1",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Corporation Settings",
+    "bn": "কর্পোরেশন সেটিংস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.2",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Vehicle Types",
+    "bn": "যানবাহনের ধরন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.3",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Technical Specifications",
+    "bn": "প্রযুক্তিগত স্পেসিফিকেশন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.4",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Fee and VAT/TAX",
+    "bn": "ফি ও VAT/TAX",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "fees"
+  },
+  {
+    "code": "15.5",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Gazette and Policies",
+    "bn": "গেজেট ও নীতিমালা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.6",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Approval Stages",
+    "bn": "অনুমোদন ধাপ",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.7",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Financial Year",
+    "bn": "অর্থবছর",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.8",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Working Days and Holidays",
+    "bn": "কর্মদিবস ও ছুটি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.9",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Number Generation",
+    "bn": "নম্বর জেনারেশন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.10",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Bank Settings",
+    "bn": "ব্যাংক সেটিংস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.11",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Payment Gateway",
+    "bn": "পেমেন্ট গেটওয়ে",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.12",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "SMS and Notifications",
+    "bn": "SMS ও নোটিফিকেশন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.13",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Public Application Controls",
+    "bn": "পাবলিক আবেদন নিয়ন্ত্রণ",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.14",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Document Templates",
+    "bn": "ডকুমেন্ট টেমপ্লেট",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "15.15",
+    "parent": 15,
+    "main_en": "System Configuration",
+    "main_bn": "সিস্টেম কনফিগারেশন",
+    "en": "Appearance & Branding / Logo Management",
+    "bn": "লোগো ও ব্র্যান্ডিং ব্যবস্থাপনা",
+    "baseline": false,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "branding"
+  },
+  {
+    "code": "16.1",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Create User",
+    "bn": "ব্যবহারকারী তৈরি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "users"
+  },
+  {
+    "code": "16.2",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "User List",
+    "bn": "ব্যবহারকারী তালিকা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "users"
+  },
+  {
+    "code": "16.3",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "User Types",
+    "bn": "User Type ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.4",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Organization Management",
+    "bn": "Organization ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "organizations"
+  },
+  {
+    "code": "16.5",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Designation Management",
+    "bn": "Designation ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.6",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Role Management",
+    "bn": "Role ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "roles"
+  },
+  {
+    "code": "16.7",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Role Template",
+    "bn": "Role Template",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.8",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Menu and Submenu Management",
+    "bn": "মেনু ও সাবমেনু ব্যবস্থাপনা",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "menus"
+  },
+  {
+    "code": "16.9",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Page Access",
+    "bn": "পেজ অ্যাক্সেস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "roles"
+  },
+  {
+    "code": "16.10",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Action Permission",
+    "bn": "Action Permission",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "roles"
+  },
+  {
+    "code": "16.11",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "User Permission",
+    "bn": "ব্যবহারকারীভিত্তিক অনুমতি",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.12",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Data Access",
+    "bn": "ডেটা অ্যাক্সেস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.13",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Field Permission",
+    "bn": "Field Permission",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.14",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Dashboard Configuration",
+    "bn": "ড্যাশবোর্ড কনফিগারেশন",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.15",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Permission Change History",
+    "bn": "অনুমতি পরিবর্তনের ইতিহাস",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.16",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Activity Log",
+    "bn": "কার্যক্রম লগ",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": "audit"
+  },
+  {
+    "code": "16.17",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Password Reset",
+    "bn": "পাসওয়ার্ড রিসেট",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.18",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Session Management",
+    "bn": "Session Management",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.19",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "System Health",
+    "bn": "System Health",
+    "baseline": true,
+    "source_roles": [
+      "CC"
+    ],
+    "page": ""
+  },
+  {
+    "code": "16.20",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "My Profile",
+    "bn": "আমার প্রোফাইল",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "DMP",
+      "CIT",
+      "FIT",
+      "GOV",
+      "INF"
+    ],
+    "page": "profile"
+  },
+  {
+    "code": "16.21",
+    "parent": 16,
+    "main_en": "User & Security Management",
+    "main_bn": "ব্যবহারকারী ও নিরাপত্তা",
+    "en": "Change Password",
+    "bn": "পাসওয়ার্ড পরিবর্তন",
+    "baseline": true,
+    "source_roles": [
+      "CC",
+      "FAC",
+      "DMP",
+      "CIT",
+      "FIT",
+      "GOV",
+      "INF"
+    ],
+    "page": "profile"
+  }
+]

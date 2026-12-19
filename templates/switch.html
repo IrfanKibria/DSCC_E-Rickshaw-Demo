@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="panel form-panel"><h1>Switch portal</h1><p>Sign out of your current account before entering the other portal.</p><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="button">Sign out</button></form></section>{% endblock %}
